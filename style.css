@@ -1,0 +1,260 @@
+:root {
+    --gold: #C5A059;
+    --royal-red: #580000;
+    --cream: #FFFBF2;
+    --white: #FFFFFF;
+}
+
+body {
+    margin:0;
+    background:var(--cream);
+    font-family:'Poppins',sans-serif;
+}
+
+/* HERO */
+.hero {
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('images/couple1.jpg') center/cover no-repeat;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:var(--gold);
+}
+
+.couple-names {
+    font-family:'Great Vibes',cursive;
+    font-size:5rem;
+}
+
+.tagline {
+    font-size:1.3rem;
+}
+
+.save-date {
+    margin-top:10px;
+    font-size:1.2rem;
+    letter-spacing:3px;
+}
+
+/* COUNTDOWN */
+.countdown {
+    padding:40px;
+    text-align:center;
+}
+
+.timer-grid {
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.t-box {
+    background:var(--white);
+    padding:20px 25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    min-width:90px;
+}
+
+.t-box span {
+    font-size:2.5rem;
+    color:var(--royal-red);
+    font-weight:bold;
+}
+
+.t-box p {
+    margin:0;
+    font-weight:600;
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align:center;
+    font-family:'Cinzel',serif;
+    font-size:2rem;
+    color:var(--royal-red);
+}
+
+/* COUPLE */
+.couple-flex {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.profile-card {
+    background:var(--white);
+    border:2px solid var(--gold);
+    padding:30px;
+    border-radius:30px;
+    text-align:center;
+    width:280px;
+}
+
+.profile-img {
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    margin:auto;
+    margin-bottom:15px;
+    border:4px solid var(--gold);
+    background-size:cover;
+    background-position:center;
+}
+
+.profile-img.groom {
+    background:url('images/groom.jpg') center/cover no-repeat;
+}
+
+.profile-img.bride {
+    background:url('images/bride.jpg') center/cover no-repeat;
+}
+
+.ring-separator {
+    font-size:3rem;
+    color:var(--gold);
+}
+
+/* EVENTS */
+.timeline {
+    max-width:600px;
+    margin:auto;
+}
+
+.event-card {
+    background:var(--white);
+    margin:15px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.event-card.highlight {
+    border:3px solid var(--gold);
+}
+
+/* GALLERY */
+.gallery-box {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    padding:20px;
+}
+
+.gallery-box div {
+    width:260px;
+    height:180px;
+    border-radius:12px;
+    border:3px solid var(--royal-red);
+    background-size:cover;
+    background-position:center;
+}
+
+.photo1{background:url('images/photo1.jpg');}
+.photo2{background:url('images/photo2.jpg');}
+.photo3{background:url('images/photo3.jpg');}
+.photo4{background:url('images/photo4.jpg');}
+.photo5{background:url('images/photo5.jpg');}
+
+/* VENUE */
+.venue-card {
+    background:var(--white);
+    padding:30px;
+    border-radius:20px;
+    max-width:500px;
+    margin:auto;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.map-btn {
+    background:var(--gold);
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align:center;
+    padding:20px;
+    color:var(--royal-red);
+    font-family:'Great Vibes',cursive;
+    font-size:1.5rem;
+}
+
+.credit {
+    font-family:'Poppins',sans-serif;
+    font-size:14px;
+    margin-top:5px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .couple-names{font-size:3rem;}
+    .couple-flex{gap:30px;}
+}
+/* ===== Responsive Fix ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Make images responsive */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Center main container */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  
+  h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .section {
+    padding: 20px 10px;
+  }
+
+  nav {
+    text-align: center;
+  }
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitin ❤️ Harshali Wedding</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LANGUAGE SWITCH -->
+<div style="position:fixed; top:15px; right:15px; z-index:999;">
+  <button onclick="setLang('mr')">मराठी</button>
+  <button onclick="setLang('en')">English</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h1 class="couple-names" id="coupleNames">नितीन <span>&</span> हर्षाली</h1>
+    <p class="tagline" id="tagline">आमचा शुभविवाह सोहळा</p>
+    <div class="save-date">08 • 02 • 2026</div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown">
+  <div class="timer-grid">
+    <div class="t-box"><span id="days">00</span><p id="dLabel">दिवस</p></div>
+    <div class="t-box"><span id="hours">00</span><p id="hLabel">तास</p></div>
+    <div class="t-box"><span id="mLabel">00</span><p id="minLabel">मिनिटे</p></div>
+  </div>
+</section>
+
+<!-- COUPLE -->
+<section class="couple-section">
+  <h2 class="section-title" id="coupleTitle">राजकीय जोडपे</h2>
+
+  <div class="couple-flex">
+
+    <div class="profile-card">
+      <div class="profile-img groom"></div>
+      <h3 id="groomName">नितीन</h3>
+      <p>B.A., LL.B., LLM, DCL</p>
+      <p id="groomInfo">
+        सौ. पद्मिनी व श्री. धनंजय बाळवंत मावळे यांचे सुपुत्र<br>
+        रा. लोणीमावळा, ता. पारनेर, जि. अहिल्यानगर
+      </p>
+    </div>
+
+    <div class="ring-separator">💍</div>
+
+    <div class="profile-card">
+      <div class="profile-img bride"></div>
+      <h3 id="brideName">हर्षाली</h3>
+      <p>B.A., LL.B., LLM, DCL</p>
+      <p id="brideInfo">
+        सौ. रश्मी व श्री. शरद अशोक अमरुते यांची सुकन्या<br>
+        रा. कल्याण
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events-itinerary">
+  <h2 class="section-title" id="eventTitle">विवाह उत्सव</h2>
+  <div class="timeline">
+    <div class="event-card">
+      <h4 id="haldiTitle">हळद व मेहंदी</h4>
+      <p id="haldiTime">07 फेब्रुवारी 2026 | सायं. 5:00 वा.</p>
+    </div>
+    <div class="event-card highlight">
+      <h4 id="vivahTitle">शुभविवाह</h4>
+      <p id="vivahTime">08 फेब्रुवारी 2026 | सायं. 7:09 वा.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <h2 class="section-title" id="galleryTitle">आमचे खास क्षण</h2>
+  <div class="gallery-box">
+    <div class="photo1"></div>
+    <div class="photo2"></div>
+    <div class="photo3"></div>
+    <div class="photo4"></div>
+    <div class="photo5"></div>
+  </div>
+</section>
+
+<!-- VENUE -->
+<section class="venue">
+  <h2 class="section-title" id="venueTitle">भव्य स्थळ</h2>
+  <div class="venue-card">
+    <p>Orson Lakeview Resort</p>
+    <p id="venueAddr">अल्कुटी, ता. पारनेर, जि. अहिल्यानगर</p>
+    <button class="map-btn" id="venueBtn"
+      onclick="window.open('https://maps.google.com/?q=Orson+Lakeview+Resort+Alkuti')">
+      स्थळाकडे जा
+    </button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p id="footerText">प्रेमाने, नितीन व हर्षाली</p>
+  <p class="credit">Created by Chaitanya Shendkar – 7798797017</p>
+</footer>
+
+<!-- COUNTDOWN SCRIPT -->
+<script>
+function updateCountdown() {
+  const weddingDate = new Date("2026-02-08T19:09:00").getTime();
+  const now = new Date().getTime();
+  const diff = weddingDate - now;
+
+  const days = Math.floor(diff / (1000*60*60*24));
+  const hours = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+  const mins = Math.floor((diff % (1000*60*60))/(1000*60));
+
+  document.getElementById("days").innerText = days;
+  document.getElementById("hours").innerText = hours;
+  document.getElementById("mLabel").innerText = mins;
+}
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+function setLang(lang){
+  if(lang === "en"){
+    document.getElementById("coupleNames").innerHTML = "Nitin <span>&</span> Harshali";
+    document.getElementById("tagline").innerText = "We are getting married!";
+    document.getElementById("dLabel").innerText = "Days";
+    document.getElementById("hLabel").innerText = "Hours";
+    document.getElementById("minLabel").innerText = "Mins";
+    document.getElementById("coupleTitle").innerText = "The Couple";
+    document.getElementById("groomName").innerText = "Nitin";
+    document.getElementById("brideName").innerText = "Harshali";
+    document.getElementById("groomInfo").innerHTML =
+      "Son of Sau. Padmini & Shri. Dhananjay Balwant Mavale<br>Resident: Lonimavala, Parner, Ahilyanagar";
+    document.getElementById("brideInfo").innerHTML =
+      "Daughter of Sau. Rashmi & Shri. Sharad Ashok Amrute<br>Resident: Kalyan";
+    document.getElementById("eventTitle").innerText = "Wedding Events";
+    document.getElementById("haldiTitle").innerText = "Haldi & Mehendi";
+    document.getElementById("haldiTime").innerText = "07 Feb 2026 | 5:00 PM";
+    document.getElementById("vivahTitle").innerText = "Shubh Vivah";
+    document.getElementById("vivahTime").innerText = "08 Feb 2026 | 7:09 PM";
+    document.getElementById("galleryTitle").innerText = "Our Moments";
+    document.getElementById("venueTitle").innerText = "Wedding Venue";
+    document.getElementById("venueAddr").innerText = "Alkuti, Parner, Ahilyanagar";
+    document.getElementById("venueBtn").innerText = "Navigate to Venue";
+    document.getElementById("footerText").innerText = "With Love, Nitin & Harshali";
+  }
+  else {
+    location.reload(); // Back to Marathi default
+  }
+}
+</script>
+
+</body>
+</html>
